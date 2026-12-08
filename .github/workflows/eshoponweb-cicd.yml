@@ -9,7 +9,7 @@ env:
   LOCATION: swedencentral
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 22842e7c-76a4-4fe7-b1ac-47abf456d513
-  WEBAPP-NAME: devops-webapp-westeurope-2709729759
+  WEBAPP-NAME: devops-webapp-swedencentral-2709729759
 
 jobs:
   #Build, test and publish .net web project in repository
